@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Madhumitha! 👋
 
-<!--
-**madhumithathota365-web/madhumithathota365-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science and Engineering Student
+🏫 Aditya College of Engineering
+💻 Interested in Software Development and AI
 
-Here are some ideas to get you started:
+My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Waste Food Management System – A platform for managing surplus food donations.
+- EcoPack – A food packaging and storage management system.
+
+Currently Learning
+
+- Java
+- Data Structures
+- SQL
+- Web Development
+
+Goals
+
+To become a skilled Software Engineer and build useful technology solutions.
+
